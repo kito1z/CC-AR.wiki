@@ -52,6 +52,3 @@ For example, the color `0xFF00FF00` means:
 * `00` — blue = 0
 
 This results in a fully opaque green color.
-
-Adjust the values to create custom colors and transparency levels.
-
