@@ -11,8 +11,6 @@ drawLine3D(String id, number color, number ax, number ay, number az, number bx, 
 * **ax, ay, az** – coordinates of the start point.
 * **bx, by, bz** – coordinates of the end point.
 
----
-
 ## Item
 
 Draws a static item model in the world.
@@ -27,8 +25,6 @@ drawItemIcon3D(String id, number x, number y, number z, number xRot, number yRot
 * **yRot** – yaw (rotation around the Y axis).
 * **size** – scale of the item model.
 * **item** – Minecraft item ID, for example: `"minecraft:apple"`
-
----
 
 ## Text
 
