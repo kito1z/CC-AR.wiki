@@ -28,3 +28,30 @@ To retrieve all elements currently in the buffer:
 controller.getAllElements()
 ```
 This returns a table where each key is an element ID and each value is the element type.
+
+## Colors
+
+Colors should be provided as hexadecimal values in ARGB format. For example:
+
+```lua
+0xFF00FF00 -- solid green
+```
+
+The ARGB format consists of four two-digit hexadecimal values:
+
+* **A** (Alpha): transparency — `00` is fully transparent, `FF` is fully opaque
+* **R** (Red): red component (from `00` to `FF`)
+* **G** (Green): green component (from `00` to `FF`)
+* **B** (Blue): blue component (from `00` to `FF`)
+
+For example, the color `0xFF00FF00` means:
+
+* `FF` — fully opaque (alpha)
+* `00` — red = 0
+* `FF` — green = 255
+* `00` — blue = 0
+
+This results in a fully opaque green color.
+
+Adjust the values to create custom colors and transparency levels.
+
