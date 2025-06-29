@@ -41,4 +41,4 @@ drawText3D(String id, int color, number x, number y, number z, number xRot, numb
 * **yRot** – yaw (rotation around the Y axis).
 * **size** – scale of the text.
 * **text** – label content.
-* **centered** – if `true`, the text is centered on the point; if `false`, the text is drawn below and to the right of the point.
+* **centered** - whether the text should be centered.
