@@ -33,7 +33,7 @@ drawItemIcon2D(String id, number x, number y, String item)
 
 ## Text
 
-draws text on screen.
+draws text on the screen.
 
 ```lua
 drawText2D(String id, number color, number x, number y, String text, boolean centered)
@@ -43,17 +43,17 @@ drawText2D(String id, number color, number x, number y, String text, boolean cen
 * **color** – color of the text.
 * **x, y** – position of the text (from the top-left corner of the screen).
 * **text** - label content.
-* **centered** - is text should be centered.
+* **centered** - whether the text should be centered.
 
 ## Rect
 
-draws colored box on screen.
+draws colored rect on the screen.
 
 ```lua
 drawRect2D(String id, number color, number x1, number y1, number x2, number y2)
 ```
 
 * **id** – element ID.
-* **color** – color of the text.
-* **x1, y1** - start rect coordinates.
-* **x2, y2** - end rect coordinates.
+* **color** – color of the rect.
+* **x1, y1** - start coordinates of the rect.
+* **x2, y2** - end coordinates of the rect.
