@@ -15,7 +15,7 @@ drawVerticalLine2D(String id, number color, number x, number y, number targetY)
 ```
 
 * **id** – element ID.
-* **color** – color of the line.
+* **color** – [color](https://github.com/kito1z/CC-AR/wiki#colors) of the line.
 * **x, y** – start position of the line (from the top-left corner of the screen).
 * **targetX, targetY** – coordinates of the line's end point.
 
@@ -40,7 +40,7 @@ drawText2D(String id, number color, number x, number y, String text, boolean cen
 ```
 
 * **id** – element ID.
-* **color** – color of the text.
+* **color** – [color](https://github.com/kito1z/CC-AR/wiki#colors) of the text.
 * **x, y** – position of the text (from the top-left corner of the screen).
 * **text** - label content.
 * **centered** - whether the text should be centered.
@@ -54,6 +54,6 @@ drawRect2D(String id, number color, number x1, number y1, number x2, number y2)
 ```
 
 * **id** – element ID.
-* **color** – color of the rect.
+* **color** – [color](https://github.com/kito1z/CC-AR/wiki#colors) of the rect.
 * **x1, y1** - start coordinates of the rect.
 * **x2, y2** - end coordinates of the rect.
