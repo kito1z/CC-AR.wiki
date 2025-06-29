@@ -7,7 +7,7 @@ drawLine3D(String id, number color, number ax, number ay, number az, number bx, 
 ```
 
 * **id** – element ID.
-* **color** – color of the line.
+* **color** – [color](https://github.com/kito1z/CC-AR/wiki#colors) of the line.
 * **ax, ay, az** – coordinates of the start point.
 * **bx, by, bz** – coordinates of the end point.
 
@@ -35,7 +35,7 @@ drawText3D(String id, int color, number x, number y, number z, number xRot, numb
 ```
 
 * **id** – element ID.
-* **color** – text color.
+* **color** – text [color](https://github.com/kito1z/CC-AR/wiki#colors).
 * **x, y, z** – coordinates of the text.
 * **xRot** – pitch (rotation around the X axis).
 * **yRot** – yaw (rotation around the Y axis).
