@@ -23,7 +23,8 @@ To delete a specific element by its ID:
 controller.delete(id)
 ```
 
-To retrieve all elements currently in the buffer:\n
+To retrieve all elements currently in the buffer:
+
 _(This returns a table where each key is an element ID and each value is the element type.)_
 ```lua
 controller.getAllElements()
