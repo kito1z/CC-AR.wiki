@@ -1,0 +1,30 @@
+## How to Use AR Goggles
+
+1. Place and connect the AR Controller to a computer.
+2. Right-click the controller with the goggles to link them. (Multiple goggles can be linked to a single controller.)
+3. Wear the goggles.
+
+## Code Basics
+
+The AR Controller maintains a buffer of drawable elements. Each draw function requires an `id`. If an element with that `id` already exists in the buffer, it will be overwritten.
+
+To update the buffer and send changes to all connected goggles, use:
+```lua
+controller.update()
+```
+
+To clear all elements from the buffer:
+```lua
+controller.clear()
+```
+
+To delete a specific element by its ID:
+```lua
+controller.delete(id)
+```
+
+To retrieve all elements currently in the buffer:
+```lua
+controller.getAllElements()
+```
+This returns a table where each key is an element ID and each value is the element type.
