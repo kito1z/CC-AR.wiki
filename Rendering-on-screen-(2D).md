@@ -1,3 +1,12 @@
+## Anchors
+
+Sets anchor point for element.
+```lua
+setAnchor(String element, number x, number y)
+```
+* **element** - element id.
+* **x, y** - anchor coordinates, where (0,0) is top-left and (1,1) is bottom-right.
+
 ## Line
 
 Draws a line on the screen.
