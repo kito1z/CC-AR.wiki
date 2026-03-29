@@ -1,23 +1,16 @@
 ## Line
 
-**!!! DIAGONAL LINES NOT SUPPORTED !!!**
-
-Draws a horizontal line on the screen.
+Draws a line on the screen.
 
 ```lua
-drawHorizontalLine2D(String id, number color, number x, number y, number targetX)
-```
-
-Draws a vertical line on the screen.
-
-```lua
-drawVerticalLine2D(String id, number color, number x, number y, number targetY)
+drawLine2D(String id, number color, number thickness, number x, number y, number bx, number by)
 ```
 
 * **id** – element ID.
 * **color** – [color](https://github.com/kito1z/CC-AR/wiki#colors) of the line.
+* **thickness** - thickness of the line.
 * **x, y** – start position of the line (from the top-left corner of the screen).
-* **targetX, targetY** – coordinates of the line's end point.
+* **bx, by** – coordinates of the line's end point.
 
 ## Item
 
